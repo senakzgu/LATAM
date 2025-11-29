@@ -168,16 +168,6 @@ Tam otomasyon sağlar.
 
 ---
 
-# 🧪 Örnek Dashboard Görselleri (istersen ekleyebilirim)
-
-* Ülke dağılım grafiği
-* Saldırı tipi grafiği
-* Filtreli haber görünümü
-
-İstersen sana özel görseller oluşturayım.
-
----
-
 # 🌐 Yol Haritası
 
 İsteğe bağlı geliştirilebilir:
