@@ -1,0 +1,12 @@
+{
+    "Ransomware": ["\\bransomware\\b", "encrypt(ed|ion)?", "locker", "blackcat", "lockbit"],
+    "Phishing": ["\\bphish(ing)?\\b", "credential steal", "spoof(ed)?"],
+    "Data Breach": ["data leak", "breach(ed)?", "exposed data"],
+    "Malware": ["\\bmalware\\b", "\\btrojan\\b", "backdoor", "infostealer"],
+    "Vulnerability": ["cve-\\d{4}-\\d+", "zero[- ]day", "remote code execution"],
+    "DDoS": ["\\bddos\\b", "denial of service"],
+    "APT": ["\\bapt\\b", "nation-state", "espionage"],
+    "Botnet": ["\\bbotnet\\b", "command and control", "c2"],
+    "Supply Chain": ["supply chain", "vendor compromise"],
+    "Web Attack": ["webshell", "sql injection", "xss", "directory traversal"]
+}

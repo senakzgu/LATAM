@@ -1,0 +1,21 @@
+{
+    "Mexico": ["mexico", "méxico", "mexican", "mexicano", "cdmx", "ciudad de mexico"],
+    "Brazil": ["brazil", "brasil", "brazilian", "brasileiro", "rio de janeiro", "sao paulo"],
+    "Argentina": ["argentina", "argentino", "argentinian", "buenos aires"],
+    "Chile": ["chile", "chileno", "chilean", "santiago de chile"],
+    "Colombia": ["colombia", "colombiano", "colombian", "bogotá", "bogota"],
+    "Peru": ["peru", "perú", "peruvian", "peruano", "lima"],
+    "Ecuador": ["ecuador", "ecuatoriano", "ecuadorian", "quito"],
+    "Venezuela": ["venezuela", "venezolano", "venezuelan", "caracas"],
+    "Uruguay": ["uruguay", "uruguayo", "uruguayan", "montevideo"],
+    "Paraguay": ["paraguay", "paraguayan", "paraguayo", "asuncion"],
+    "Bolivia": ["bolivia", "boliviano", "bolivian", "la paz"],
+    "Guatemala": ["guatemala", "guatemalteco", "guatemalan"],
+    "Honduras": ["honduras", "hondureño", "honduran"],
+    "El Salvador": ["el salvador", "salvadoreño", "san salvador", "salvadoran"],
+    "Nicaragua": ["nicaragua", "nicaraguan", "nicaragüense"],
+    "Costa Rica": ["costa rica", "costa rican", "san jose", "tico"],
+    "Panama": ["panama", "panamanian", "panamá", "panameño"],
+    "Cuba": ["cuba", "cuban", "cubano", "la habana", "havana"],
+    "Dominican Republic": ["dominican republic", "república dominicana", "dominicano"]
+}

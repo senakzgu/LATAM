@@ -1,0 +1,21 @@
+{
+    "Mexico": ["\\bmexico\\b", "\\bmexican(o|a)?\\b", "\\bcdmx\\b"],
+    "Brazil": ["\\bbrazil\\b", "\\bbrasil\\b", "\\bbrazilian\\b"],
+    "Argentina": ["\\bargentina\\b", "\\bargent(inian|ino|ina)?\\b"],
+    "Chile": ["\\bchile\\b", "\\bchilean(o|a)?\\b"],
+    "Colombia": ["\\bcolombia\\b", "\\bcolombian(o|a)?\\b"],
+    "Peru": ["\\bperu\\b", "\\bperuvian\\b"],
+    "Ecuador": ["\\becuador\\b", "\\becuadorian\\b"],
+    "Venezuela": ["\\bvenezuela\\b", "\\bvenezuelan(o|a)?\\b"],
+    "Uruguay": ["\\buruguay\\b"],
+    "Paraguay": ["\\bparaguay\\b"],
+    "Bolivia": ["\\bbolivia\\b"],
+    "Guatemala": ["\\bguatemala\\b"],
+    "Honduras": ["\\bhonduras\\b"],
+    "El Salvador": ["\\bel salvador\\b"],
+    "Nicaragua": ["\\bnicaragua\\b"],
+    "Costa Rica": ["\\bcosta rica\\b"],
+    "Panama": ["\\bpanama\\b"],
+    "Cuba": ["\\bcuba\\b", "\\bcuban(o|a)?\\b"],
+    "Dominican Republic": ["\\bdominican republic\\b"]
+}

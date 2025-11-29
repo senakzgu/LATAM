@@ -1,0 +1,44 @@
+{
+    "Ransomware": [
+        "ransomware", "double extortion", "encrypt", "decryption",
+        "payload", "locker", "lockbit", "medusa", "blackcat", "alphv"
+    ],
+    "Phishing": [
+        "phishing", "credential harvest", "fake login", "spoofed",
+        "email scam", "credential theft", "phishing kit"
+    ],
+    "Data Breach": [
+        "breach", "data leak", "database leaked", "exposed records",
+        "information leak", "customer data"
+    ],
+    "Malware": [
+        "malware", "trojan", "infostealer", "stealer", "loader",
+        "keylogger", "spyware", "backdoor", "rat", "remote access trojan",
+        "worm", "virus", "dropper"
+    ],
+    "Vulnerability": [
+        "cve-", "vulnerability", "zero-day", "0day", "exploit",
+        "remote code execution", "privilege escalation",
+        "sql injection", "arbitrary code execution"
+    ],
+    "DDoS": [
+        "ddos", "distributed denial", "traffic overload", "botnet attack"
+    ],
+    "APT": [
+        "apt", "nation-state", "state sponsored", "espionage",
+        "cyber espionage", "reconnaissance operation",
+        "advanced persistent threat"
+    ],
+    "Botnet": [
+        "botnet", "c2", "command and control", "dga",
+        "infected devices", "bot herder"
+    ],
+    "Supply Chain": [
+        "supply chain", "third party compromise", "vendor compromise",
+        "dependency attack", "software supply chain"
+    ],
+    "Web Attack": [
+        "webshell", "defacement", "sql injection", "xss",
+        "web exploit", "directory traversal"
+    ]
+}
